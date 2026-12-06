@@ -51,10 +51,12 @@
     "**/undici/@fastify/busboy": "^3.2.2",
     "**/tsx/esbuild": "^0.28.1",
     "**/@vercel/python-analysis/js-yaml": "^4.3.2",
-    "**/@vercel/python-analysis/minimatch": "^11.0.1",
+    "**/@vercel/python-analysis/minimatch": "^11.0.7",
     "**/@vercel/python-analysis/smol-toml": "^1.9.0",
     "**/@vercel/node/undici": "^6.29.1",
-    "**/@typescript-eslint/typescript-estree/minimatch": "^11.0.1",
-    "**/glob/minimatch": "^11.0.1"
+    "**/@typescript-eslint/typescript-estree/minimatch": "^11.0.7",
+    "**/glob/minimatch": "^11.0.7",
+    "**/glob": "^14.0.6",
+    "**/tar": "^8.0.0"
   }
 }

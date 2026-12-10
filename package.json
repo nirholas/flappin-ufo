@@ -4,11 +4,26 @@
   "private": true,
   "version": "0.0.0",
   "description": "A Flappy Bird-style web game where you pilot a UFO through fields of asteroids, with a global leaderboard and ghost replay.",
+  "keywords": [
+    "flappy-bird",
+    "game",
+    "ufo",
+    "asteroids",
+    "browser-game",
+    "react",
+    "typescript",
+    "vite",
+    "tailwindcss",
+    "leaderboard"
+  ],
   "repository": {
     "type": "git",
     "url": "https://github.com/nirholas/flappin-ufo.git"
   },
-  "homepage": ".",
+  "bugs": {
+    "url": "https://github.com/nirholas/flappin-ufo/issues"
+  },
+  "homepage": "https://nirholas.github.io/flappin-ufo/",
   "type": "module",
   "scripts": {
     "dev": "vite",

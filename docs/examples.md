@@ -1,13 +1,32 @@
-# flappin-ufo examples
+# Flappin UFO examples
 
-A Flappy Bird-style web game where you pilot a UFO through fields of asteroids, with a global leaderboard and ghost replay.
+Commands taken from the [README](https://github.com/nirholas/flappin-ufo#readme).
 
-## Example 1
+## Run the game locally
 
 ```bash
 yarn
 yarn dev
 ```
 
+## Build a static copy
 
-Every snippet above is taken from the [repository documentation](https://github.com/nirholas/flappin-ufo#readme).
+```bash
+yarn build
+yarn preview
+```
+
+`yarn build` writes a static site to `dist/` that any static host can serve.
+
+## Point a dev client at a deployed leaderboard API
+
+```bash
+VITE_LEADERBOARD_API=https://your-host.example/api yarn dev
+```
+
+## Run the checks
+
+```bash
+yarn lint
+yarn test
+```

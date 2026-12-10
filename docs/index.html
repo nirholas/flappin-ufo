@@ -1,12 +1,38 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>flappin-ufo documentation</title>
-<meta name="description" content="A Flappy Bird-style web game where you pilot a UFO through fields of asteroids, with a global leaderboard and ghost replay.">
-<meta property="og:title" content="flappin-ufo documentation">
-<meta property="og:description" content="A Flappy Bird-style web game where you pilot a UFO through fields of asteroids, with a global leaderboard and ghost replay.">
+<title>Flappin UFO: a Flappy Bird style web game with a UFO and asteroids</title>
+<meta name="description" content="Flappin UFO is a Flappy Bird style browser game: tap to thrust a UFO through asteroid pillars on levels that get longer, with a leaderboard and a ghost replay of the best run. Source for React 19, TypeScript and Vite.">
+<link rel="canonical" href="https://nirholas.github.io/flappin-ufo/">
+<link rel="icon" type="image/png" href="https://nirholas.github.io/flappin-ufo/icon.png">
+<meta property="og:site_name" content="Flappin UFO">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='13' font-size='13'>&#128230;</text></svg>">
+<meta property="og:url" content="https://nirholas.github.io/flappin-ufo/">
+<meta property="og:title" content="Flappin UFO: a Flappy Bird style web game with a UFO and asteroids">
+<meta property="og:description" content="Tap to thrust a UFO through asteroid pillars. Levels get longer and tighter, and a ghost UFO replays the best run.">
+<meta property="og:image" content="https://nirholas.github.io/flappin-ufo/cover-photo.png">
+<meta property="og:image:width" content="1090">
+<meta property="og:image:height" content="419">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Flappin UFO: a Flappy Bird style web game with a UFO and asteroids">
+<meta name="twitter:description" content="Tap to thrust a UFO through asteroid pillars. Levels get longer and tighter, and a ghost UFO replays the best run.">
+<meta name="twitter:image" content="https://nirholas.github.io/flappin-ufo/cover-photo.png">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "SoftwareSourceCode",
+ "name": "Flappin UFO",
+ "description": "A Flappy Bird style web game where you pilot a UFO through fields of asteroids. Levels get longer and tighter as you progress. Built with React 19, TypeScript and Vite.",
+ "url": "https://nirholas.github.io/flappin-ufo/",
+ "image": "https://nirholas.github.io/flappin-ufo/cover-photo.png",
+ "codeRepository": "https://github.com/nirholas/flappin-ufo",
+ "programmingLanguage": "TypeScript",
+ "runtimePlatform": "Web browser",
+ "author": {
+  "@type": "Person",
+  "name": "nirholas",
+  "url": "https://github.com/nirholas"
+ }
+}</script>
 <style>
 *,*::before,*::after{box-sizing:border-box}
 :root{--bg:#0b0d12;--panel:#12151d;--panel2:#161a24;--line:#242a38;--fg:#e7eaf3;
@@ -58,63 +84,71 @@ footer.site{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--mut
 .badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
 .badge{border:1px solid var(--line);border-radius:999px;padding:3px 11px;font-size:12px;color:var(--muted)}
 </style></head><body>
+</head><body>
 <header class="site"><div class="wrap">
-  <a class="brand" href="./index.html">flappin-ufo <span>docs</span></a>
+  <a class="brand" href="./">Flappin UFO <span>docs</span></a>
   <nav class="top">
-    <a href="#start">Get started</a><a href="#examples">Examples</a>
-    <a href="./getting-started.md">Guide</a>
+    <a href="#play">How to play</a><a href="#start">Run it</a><a href="#faq">FAQ</a>
     <a href="https://github.com/nirholas/flappin-ufo">GitHub</a>
   </nav>
 </div></header>
-<div class="wrap">
+<main class="wrap">
 <section class="hero" style="border:0">
   <span class="eyebrow">nirholas / flappin-ufo</span>
-  <h1>flappin-ufo</h1>
-  <p class="lede">A Flappy Bird-style web game where you pilot a UFO through fields of asteroids, with a global leaderboard and ghost replay.</p>
-  <div class="badges"><span class="badge">v0.0.0</span><span class="badge">SEE LICENSE IN LICENSE</span><span class="badge">TypeScript</span></div>
+  <h1>Flappin UFO</h1>
+  <p class="lede">Flappin UFO is a Flappy Bird style web game where you pilot a UFO through fields of asteroids. Levels get longer and tighter as you progress, and a ghost UFO replays the best run so you can race it.</p>
   <div class="cta">
-    <a class="btn" href="#start">Get started</a>
+    <a class="btn" href="#start">Run it locally</a>
     <a class="btn ghost" href="https://github.com/nirholas/flappin-ufo">View source</a>
   </div>
-  <div class="install"><code>git clone https://github.com/nirholas/flappin-ufo.git</code><button class="copy" type="button">Copy</button></div>
+  <div class="install"><code>git clone https://github.com/nirholas/flappin-ufo.git &amp;&amp; cd flappin-ufo &amp;&amp; yarn &amp;&amp; yarn dev</code><button class="copy" type="button">Copy</button></div>
+  <p class="sub" style="margin-top:14px">There is no public deployment right now. The earlier Vercel host is offline, so you run the game from source.</p>
 </section>
 
-<section id="features"><h2 class="sec">What it does</h2><p class="sub">Capabilities documented in this repository.</p><div class="grid"><div class="card"><h3>Hosting</h3><p>See the <a href="https://github.com/nirholas/flappin-ufo#readme">full documentation</a> for details.</p></div><div class="card"><h3>Tech</h3><p>See the <a href="https://github.com/nirholas/flappin-ufo#readme">full documentation</a> for details.</p></div><div class="card"><h3>Scripts</h3><p>See the <a href="https://github.com/nirholas/flappin-ufo#readme">full documentation</a> for details.</p></div><div class="card"><h3>How to play</h3><p>See the <a href="https://github.com/nirholas/flappin-ufo#readme">full documentation</a> for details.</p></div><div class="card"><h3>Leaderboard</h3><p>See the <a href="https://github.com/nirholas/flappin-ufo#readme">full documentation</a> for details.</p></div><div class="card"><h3>Project layout</h3><p>See the <a href="https://github.com/nirholas/flappin-ufo#readme">full documentation</a> for details.</p></div></div></section>
+<section id="play"><h2 class="sec">How to play</h2><p class="sub">One input: press and hold, or tap.</p>
+<div class="grid">
+<div class="card"><h3>Thrust and fall</h3><p>Press and hold with a mouse or touch to thrust upward. Release to fall.</p></div>
+<div class="card"><h3>Pillars</h3><p>Fly through the gaps between asteroid pillars. Each pillar you pass adds to your score.</p></div>
+<div class="card"><h3>Levels</h3><p>Level 1 has 7 pillars. Each level adds 2 more, and the asteroids grow taller so the gaps tighten, up to a cap.</p></div>
+<div class="card"><h3>Ghost replay</h3><p>A ghost UFO replays the current top run alongside you.</p></div>
+<div class="card"><h3>Leaderboard</h3><p>Scores are stored in <code>localStorage</code> by default. Set up the optional Upstash Redis API for a shared global board.</p></div>
+<div class="card"><h3>Stack</h3><p>React 19, TypeScript 5.7, Vite 7, Tailwind CSS 4 and Vitest.</p></div>
+</div></section>
 
 <section id="start">
-  <h2 class="sec">Get started</h2>
-  <p class="sub">Install it, then run your first command.</p>
-  <pre><code>git clone https://github.com/nirholas/flappin-ufo.git</code></pre>
-  <table><thead><tr><th>Command</th><th>Runs</th></tr></thead><tbody><tr><td><code>npm run dev</code></td><td><code>vite</code></td></tr><tr><td><code>npm run build</code></td><td><code>tsc -b &amp;&amp; vite build</code></td></tr><tr><td><code>npm run lint</code></td><td><code>eslint . --report-unused-disable-directives --max-warnings 0</code></td></tr><tr><td><code>npm run test</code></td><td><code>vitest run</code></td></tr></tbody></table>
-  <p><a href="./getting-started.md">Read the full getting started guide</a></p>
-</section>
-
-<section id="examples">
-  <h2 class="sec">Examples</h2>
-  <p class="sub">Taken directly from this repository's documentation.</p>
-  <pre><code>yarn
+  <h2 class="sec">Run it locally</h2>
+  <p class="sub">Needs Node.js and yarn. Open the local URL that Vite prints.</p>
+  <pre><code>git clone https://github.com/nirholas/flappin-ufo.git
+cd flappin-ufo
+yarn
 yarn dev</code></pre>
-  <p><a href="./examples.md">More examples</a></p>
+  <table><thead><tr><th>Command</th><th>Does</th></tr></thead><tbody>
+  <tr><td><code>yarn dev</code></td><td>Start the Vite dev server</td></tr>
+  <tr><td><code>yarn build</code></td><td>Type-check and build a static site into <code>dist/</code></td></tr>
+  <tr><td><code>yarn preview</code></td><td>Preview the production build</td></tr>
+  <tr><td><code>yarn lint</code></td><td>Run ESLint</td></tr>
+  <tr><td><code>yarn test</code></td><td>Run the Vitest suite once</td></tr></tbody></table>
+  <p>More detail: <a href="https://github.com/nirholas/flappin-ufo/blob/main/docs/getting-started.md">getting started</a> and <a href="https://github.com/nirholas/flappin-ufo/blob/main/docs/examples.md">examples</a>.</p>
 </section>
 
-<section id="more">
-  <h2 class="sec">Reference</h2>
-  <div class="grid">
-    <a class="card" href="https://github.com/nirholas/flappin-ufo#readme"><h3>Full README</h3><p>Complete reference documentation.</p></a>
-    <a class="card" href="./getting-started.md"><h3>Getting started</h3><p>Install, configure, and run.</p></a>
-    <a class="card" href="./examples.md"><h3>Examples</h3><p>Copy-paste snippets that work.</p></a>
-    <a class="card" href="https://github.com/nirholas/flappin-ufo/issues"><h3>Issues</h3><p>Report a bug or request a feature.</p></a>
-  </div>
+<section id="faq">
+  <h2 class="sec">FAQ</h2>
+  <h3>Can I play Flappin UFO online?</h3>
+  <p>Not at the moment. The previous host (flappin-ufo.vercel.app) is offline. <code>yarn build</code> produces a static site any host can serve, or run <code>yarn dev</code> locally.</p>
+  <h3>Does it work without the leaderboard API?</h3>
+  <p>Yes. If the API is absent or a call fails, the client falls back to a leaderboard kept in your browser's <code>localStorage</code>.</p>
+  <h3>Is it open source?</h3>
+  <p>The source is public, but the LICENSE file reserves all rights, so it is not open source. Read the <a href="https://github.com/nirholas/flappin-ufo/blob/main/LICENSE">LICENSE</a> before reusing code.</p>
 </section>
-</div>
+</main>
 <footer class="site"><div class="wrap">
   <a href="https://github.com/nirholas/flappin-ufo">github.com/nirholas/flappin-ufo</a>
-  &middot; Documentation generated from this repository's own README and manifest.
+  &middot; <a href="https://github.com/nirholas/flappin-ufo/blob/main/README.md">README</a>
 </div></footer>
 <script>
-document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()=>{
-  const t=b.previousElementSibling.innerText.trim();
-  try{await navigator.clipboard.writeText(t);const o=b.innerText;b.innerText='Copied';
-      setTimeout(()=>b.innerText=o,1400);}catch(e){b.innerText='Press Ctrl+C';}
-}));
+document.querySelectorAll('.copy').forEach(function(b){b.addEventListener('click',async function(){
+  var t=b.previousElementSibling.innerText.trim();
+  try{await navigator.clipboard.writeText(t);var o=b.innerText;b.innerText='Copied';
+      setTimeout(function(){b.innerText=o;},1400);}catch(e){b.innerText='Press Ctrl+C';}
+});});
 </script></body></html>
